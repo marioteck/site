@@ -259,5 +259,5 @@ body.accueil { background: #0B0B12; color: #fff; --acc: #0A7469 }
 .exemples-prix b { font-size: 1rem }
 .exemples-prix small { color: var(--dim); font-size: .9rem }
 .exemples-prix em { font: 700 1.35rem var(--display); font-style: normal; color: var(--acc); white-space: nowrap }
-.exemples-prix span.ic { flex: none; width: 44px; height: 44px }
+.exemples-prix span.ic { flex: none; width: 44px; height: 44px; display: inline-grid; place-items: center }
 @media (min-width: 900px) { .svc-li.large2 { grid-column: span 2 } }
