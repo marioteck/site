@@ -13,5 +13,15 @@
 <a class="evitement" href="#contenu">Aller au contenu</a><header class="barre"><a class="marque" href="index.html" aria-label="Mario Teck, accueil"><img src="logo.svg" alt="" width="34" height="34"><b>Mario Teck</b></a><nav aria-label="Pages"><a href="reparations.html">Réparations</a><a href="logiciels.html">Logiciels</a></nav></header>
 <main class="texte" id="contenu"><h1>Page introuvable</h1><p>Cette page n'existe pas, ou plus.</p>
 <div class="actions"><a class="bt plein" href="index.html">Retour à l'accueil</a></div></main>
-<footer class="pied"><div><b>Mario Teck</b> · réparation de téléphones et logiciels · Guilherand-Granges</div><div class="pied-l"><a href="reparations.html">Réparations</a><a href="logiciels.html">Logiciels</a><a href="mentions-legales.html">Mentions légales</a></div></footer>
+<footer class="pied"><div><b>Mario Teck</b> · réparation de téléphones et logiciels · Guilherand-Granges</div><div class="pied-l"><a href="reparations.html">Réparations</a><a href="logiciels.html">Logiciels</a><a href="mentions-legales.html">Mentions légales</a></div></footer><script>
+if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1))
+  document.querySelectorAll("a.bt.ms").forEach(a => a.addEventListener("click", ev => {
+    ev.preventDefault();
+    let parti = false;
+    document.addEventListener("visibilitychange", () => { if (document.hidden) parti = true; });
+    window.addEventListener("pagehide", () => { parti = true; });
+    setTimeout(() => { if (!parti && !document.hidden) location.href = a.href; }, 2500);
+    location.href = "fb-messenger://user-thread/100055256571514";
+  }));
+</script>
 </body></html>
