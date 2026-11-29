@@ -45,8 +45,8 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 max(20px, env(safe-area-ins
   background: var(--surf); border: 1px solid var(--line); color: var(--ink); transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease }
 .bt:hover { transform: translateY(-2px); border-color: var(--acc); box-shadow: 0 10px 24px -14px var(--acc) }
 .bt svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
-.bt.fb { background: #1464D8; border-color: #1464D8; color: #fff }
-.bt.fb svg { fill: #fff; stroke: none }
+.bt.ms { background: #0A7CFF; border-color: #0A7CFF; color: #fff }
+.bt.ms svg { fill: #fff; stroke: none }
 .bt.ig { background: linear-gradient(45deg, #C13584, #833AB4 60%, #5851DB); border-color: transparent; color: #fff }
 .bt.plein { background: var(--acc); border-color: var(--acc); color: var(--acc-ink) }
 body.dev .bt.plein { background: linear-gradient(135deg, #6A4CF0, #138C7C); border-color: transparent; color: #fff }
