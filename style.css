@@ -207,7 +207,8 @@ body.accueil { background: #0B0B12; color: #fff; --acc: #0A7469 }
   .porte.dev { padding-bottom: 64px }
   .porte:hover { flex-grow: 0 }
   .app { flex-wrap: wrap }
-  .app-b { flex-direction: row; width: 100% }
+  .app-b { flex-direction: row; flex-wrap: wrap; width: 100% }
+  .app-b .bt:nth-child(3) { flex-basis: 100% }
   .app-b .bt { flex: 1 }
 }
 @media (max-width: 420px) {
